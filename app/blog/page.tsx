@@ -79,7 +79,7 @@ function Footer() {
                 IEEE Computer Society
               </p>
               </Link>
-              <Link href={"https://csks.vercel.app/home"}>
+              <Link href={"https://cs.ieeekerala.org/"}>
               <p className="text-[16px] hover:text-[#002C71] cursor-pointer text-[#646464] font-medium hover:font-bold">
               IEEE CS Kerala  
               </p>
